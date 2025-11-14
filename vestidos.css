@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+  
+html {
+  font-size: 16px;
+}
+  
+body { 
+  background: 
+    linear-gradient(rgba(255, 248, 240, 0.795), rgba(255, 248, 240, 0.644)),
+    url("https://www.creativefabrica.com/wp-content/uploads/2024/05/06/floral-daisy-pattern-peach-and-brown-Graphics-97060354-1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  color: #4b2e2e;
+  min-height: 100vh;
+  background-color: #fff8f0; 
+}
+
+h2.tema {
+  text-align: center;
+  margin-top: 5rem;
+  margin-bottom: 3rem;
+  color: #6b4226;
+  font-size: 1.8rem;
+  display: block;
+  padding-bottom: 0.3rem;
+}
+
+.linha-tema {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+#logo img {
+  width: 70px;
+  height: auto;
+  border-radius: 6px;
+}  
+
+.vestido-item {
+  background: #f5f0e6;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.vestido-item img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+.vestido-item:hover {
+  transform: translateY(-5px);
+}
+
+.vestido-item h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  color: #4b2e2e;
+}
+
+.vestido-item .preco {
+  font-weight: bold;
+  color: #27ae60;
+  margin-bottom: 0.5rem;
+}
+
+.btn-comprar {
+  background: #a67c52;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-comprar:hover {
+  background: #8b5e3c;
+}
+.servico-item {
+  background: #f5f0e6;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+.servico-item h3 {
+  font-size: 1.3rem;
+  margin: 0.8rem 0;
+  color: #4b2e2e;
+  text-align: center; 
+}
+
+.servico-item .preco {
+  font-size: 1.1rem;
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.cabecalho {
+  background: #8b5e3c;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+  
+
+.rodape {
+  background: #8b5e3c;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.cabecalho a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+.navegacao {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+  
+.navegacao a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+  
+.navegacao a:hover {
+  background: #a67c52; 
+}
+
+
+.rodape {
+  background: #8b5e3c; 
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+@media(max-width: 768px){
+  .linha-tema {
+    flex-direction: column;
+    align-items: center;
+  }
+  .vestido-item {
+    width: 90%;
+  }
+}    

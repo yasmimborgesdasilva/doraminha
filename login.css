@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #4b2e2e;
+  background:
+    linear-gradient(rgba(255, 248, 240, 0.59), rgba(255, 248, 240, 0.547)),
+    url("https://www.creativefabrica.com/wp-content/uploads/2024/05/06/floral-daisy-pattern-peach-and-brown-Graphics-97060354-1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.cabecalho {
+  background: #8b5e3c; 
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#logo img {
+  width: 70px;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Navegação */
+.navegacao {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.navegacao a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.navegacao a:hover {
+  background: #a67c52; /* marrom médio */
+}
+
+
+  /* Container do login */
+.login-container {
+  background: #f5f0e6;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  margin: 3rem auto;
+}
+
+.login-header h1 {
+  color: #6b4226;
+  margin-bottom: 0.3rem;
+  text-align: center;
+}
+
+.login-header p {
+  color: #8b5e3c;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+  /* Formulário */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.form-group label {
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+  color: #4b2e2e;
+}
+
+.form-group input {
+  padding: 0.6rem;
+  border: 1px solid #d9cbbf;
+  border-radius: 5px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #925d27;
+}
+
+  /* Opções */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.remember-me input {
+  margin-right: 0.3rem;
+}
+
+.forgot-password {
+  color: #6b4226;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+  /* Botão de login */
+.login-btn {
+  background: #a67c52;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #8b5e3c;
+}
+
+  /* Link de registro */
+.register-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.register-link a {
+  color: #6b4226;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+.rodape {
+  background: #8b5e3c;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+
+
+@media (max-width: 600px) {
+  .navegacao {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .login-container {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}

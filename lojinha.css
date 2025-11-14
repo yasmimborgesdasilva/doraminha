@@ -1,0 +1,183 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body { 
+  background: 
+    linear-gradient(rgba(255, 248, 240, 0.685), rgba(255, 248, 240, 0.548)),
+    url("https://www.creativefabrica.com/wp-content/uploads/2024/05/06/floral-daisy-pattern-peach-and-brown-Graphics-97060354-1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  color: #4b2e2e;
+  min-height: 100vh;
+  background-color: #fff8f0; 
+}
+
+
+.conteudo-principal {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.cabecalho {
+  background: #8b5e3c; 
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#logo img {
+  width: 70px;
+  height: auto;
+  border-radius: 6px;
+}
+
+
+.navegacao {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.navegacao a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.navegacao a:hover {
+  background: #a67c52; 
+}
+
+
+.hero {
+  background: #d2b48c; 
+  color: #4b2e2e; 
+  padding: 4rem 2rem;
+  text-align: center;
+  margin: 2rem 0;
+  border-radius: 8px;
+}
+
+
+.servicos {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.linha-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+
+.servico-item {
+  background: #f5f0e6;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.servico-item:hover {
+  transform: translateY(-5px);
+}
+
+.servico-item img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-comprar {
+  text-decoration: none; 
+}
+
+.servico-item img:hover {
+  transform: scale(1.05);
+}
+
+.servico-item h3 {
+  font-size: 1.3rem;
+  margin: 0.8rem 0;
+  color: #4b2e2e;
+  text-align: center;
+}
+.preco {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #27ae60;
+  margin-bottom: 0.8rem; 
+}
+
+.btn-comprar {
+  background: #a67c52;
+  color: white;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.5rem; 
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.btn-comprar:hover {
+  background: #8b5e3c;
+}
+
+
+.rodape {
+  background: #8b5e3c;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+
+@media (max-width: 1024px) {
+  .linha-produtos {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .linha-produtos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .servico-item {
+    width: 90%;
+  }
+
+  .servico-item img {
+    height: 300px;
+  }
+}
